@@ -1,9 +1,11 @@
-﻿namespace NHAP_CF.Models
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace NHAP_CF.Models
 {
     public class MonHoc
     {
-        public int idMH {  get; set; }
-        public String tenMH { get; set; }
-        public List<SV_MH> svMHs { get; set; }
+        public int Id {  get; set; }
+        public String TenMH { get; set; }
+        public List<SV_MH> sV_MHs { get; set; }
     }
 }
